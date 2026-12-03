@@ -75,6 +75,7 @@ CLI and SDK install paths: https://pubnio.com/docs/quickstart/
 
 - Official MCP Registry: `com.pubnio/pubnio`
 - Glama: https://glama.ai/mcp/connectors/com.pubnio/pubnio
+- Plug and Ship: https://plugandship.dev/p/pubnio
 
 ## Scope
 
