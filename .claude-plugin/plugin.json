@@ -1,0 +1,12 @@
+{
+  "name": "pnio",
+  "description": "Publish and schedule social posts from an agent with the PubNio CLI.",
+  "version": "1.0.0",
+  "author": {
+    "name": "PubNio",
+    "url": "https://pubnio.com"
+  },
+  "homepage": "https://pubnio.com/agents",
+  "repository": "https://github.com/pubnio/agent-skills",
+  "license": "MIT"
+}

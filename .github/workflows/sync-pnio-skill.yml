@@ -1,0 +1,38 @@
+name: Sync pnio skill
+
+on:
+  schedule:
+    - cron: "17 9 * * 1"
+  workflow_dispatch:
+
+concurrency:
+  group: sync-pnio-skill
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    name: Sync from pubnio.com
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch published skill
+        run: |
+          curl -fsSL \
+            https://pubnio.com/.well-known/agent-skills/pnio/SKILL.md \
+            -o skills/pnio/SKILL.md
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet; then
+            echo "Skill is already in sync."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add skills/pnio/SKILL.md
+          git commit -m "chore: sync pnio skill from pubnio.com"
+          git push

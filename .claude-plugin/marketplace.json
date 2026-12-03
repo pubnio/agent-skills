@@ -1,0 +1,15 @@
+{
+  "name": "pubnio",
+  "description": "PubNio agent skills and plugins.",
+  "owner": {
+    "name": "PubNio",
+    "url": "https://pubnio.com"
+  },
+  "plugins": [
+    {
+      "name": "pnio",
+      "source": "./",
+      "description": "Publish and schedule social posts from an agent with the PubNio CLI."
+    }
+  ]
+}
