@@ -9,7 +9,7 @@
     {
       "name": "pnio",
       "source": "./",
-      "description": "Publish and schedule social posts from an agent with the PubNio CLI."
+      "description": "Publish and schedule social posts to Facebook, Instagram, TikTok, LinkedIn, Pinterest, X, and YouTube from an agent."
     }
   ]
 }

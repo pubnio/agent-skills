@@ -5,6 +5,29 @@ Skills that teach coding agents to publish and schedule social posts with
 
 [![skills.sh](https://skills.sh/b/pubnio/agent-skills)](https://skills.sh/pubnio/agent-skills/pnio)
 
+## Why PubNio
+
+PubNio is social publishing infrastructure for apps and AI agents.
+
+- **$0 per connected account.** Unlimited accounts on every plan. Only confirmed
+  publishes bill; drafts, schedules, preflight checks, and failed attempts are
+  free.
+- **Pricing that scales down.** Pay as you go is $0/month with 100 free
+  confirmed publishes, then $5 per 1,000. Pro is $29/month for 10,000, then $3
+  per 1,000. Platform is $149/month for 50,000, then $2 per 1,000, with
+  white-label OAuth.
+- **Seven networks, one workspace.** Facebook Pages, Instagram, TikTok,
+  LinkedIn, Pinterest, X, and YouTube, with post analytics for Facebook,
+  Instagram, and TikTok.
+- **Agent-native surfaces.** Hosted MCP with OAuth at
+  https://pubnio.com/mcp, REST API, TypeScript and Python SDKs, and the `pnio`
+  CLI.
+- **Delivery safety.** Preflight validation, idempotency keys, per-destination
+  retries, reconcile for uncertain writes, and HMAC-SHA256 signed webhooks.
+- **No X markup.** X API fees pass through at exact provider cost.
+
+Current rates: https://pubnio.com/pricing
+
 ## Install
 
 skills.sh:
@@ -36,24 +59,17 @@ Pinterest, X, and YouTube destinations through one workspace. The skill covers:
 
 ## Connect
 
-Hosted MCP server with OAuth: `https://pubnio.com/mcp`
+Hosted MCP server with OAuth: https://pubnio.com/mcp
 
-CLI:
-
-```sh
-curl -fsSL https://pubnio.com/install.sh | sh
-pnio auth login
-```
-
-SDKs: `npm i @pubnio/sdk` or `pip install pubnio`.
+CLI and SDK install paths: https://pubnio.com/docs/quickstart/
 
 ## Links
 
+- Pricing: https://pubnio.com/pricing
+- Platforms: https://pubnio.com/platforms
 - Agents and MCP: https://pubnio.com/agents
-- MCP guide: https://pubnio.com/docs/mcp/
 - Docs: https://pubnio.com/docs/
 - API reference: https://pubnio.com/api/v1/docs
-- Pricing: https://pubnio.com/pricing
 
 ## Scope
 
