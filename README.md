@@ -71,6 +71,11 @@ CLI and SDK install paths: https://pubnio.com/docs/quickstart/
 - Docs: https://pubnio.com/docs/
 - API reference: https://pubnio.com/api/v1/docs
 
+## Listings
+
+- Official MCP Registry: `com.pubnio/pubnio`
+- Glama: https://glama.ai/mcp/connectors/com.pubnio/pubnio
+
 ## Scope
 
 This repository contains skill instructions only. Product source lives in a
