@@ -3,7 +3,7 @@
 Skills that teach coding agents to publish and schedule social posts with
 [PubNio](https://pubnio.com).
 
-[![skills.sh](https://skills.sh/b/pubnio/agent-skills)](https://skills.sh/pubnio/agent-skills)
+[![skills.sh](https://skills.sh/b/pubnio/agent-skills)](https://skills.sh/pubnio/agent-skills/pnio)
 
 ## Install
 
