@@ -1,8 +1,8 @@
 name: Sync pnio skill
 
+# Run after a production deploy so this repo matches the live skill.
+# Add a schedule once the deploy is automatic.
 on:
-  schedule:
-    - cron: "17 9 * * 1"
   workflow_dispatch:
 
 concurrency:
