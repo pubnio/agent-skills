@@ -25,6 +25,11 @@ jobs:
             https://pubnio.com/.well-known/agent-skills/pnio/SKILL.md \
             -o skills/pnio/SKILL.md
 
+      - name: Validate skill file
+        run: |
+          head -n 1 skills/pnio/SKILL.md | grep -qx -- '---'
+          grep -qx 'name: pnio' skills/pnio/SKILL.md
+
       - name: Commit if changed
         run: |
           if git diff --quiet; then
