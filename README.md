@@ -12,10 +12,11 @@ PubNio is social publishing infrastructure for apps and AI agents.
 - **$0 per connected account.** Unlimited accounts on every plan. Only confirmed
   publishes bill; drafts, schedules, preflight checks, and failed attempts are
   free.
-- **Pricing that scales down.** Pay as you go is $0/month with 100 free
-  confirmed publishes, then $5 per 1,000. Pro is $29/month for 10,000, then $3
-  per 1,000. Platform is $149/month for 50,000, then $2 per 1,000, with
-  white-label OAuth.
+- **Pricing that scales down.** Pay as you go is $0/month with 50 free
+  confirmed publishes a month on the first workspace a person creates, then
+  $20 per 1,000. Extra workspaces that person creates pay from the first
+  publish. Pro is $29/month for 3,000, then $8 per 1,000. Platform is
+  $149/month for 25,000, then $4 per 1,000.
 - **Seven networks, one workspace.** Facebook Pages, Instagram, TikTok,
   LinkedIn, Pinterest, X, and YouTube, with post analytics for Facebook,
   Instagram, and TikTok.
