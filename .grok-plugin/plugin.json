@@ -1,0 +1,20 @@
+{
+  "name": "pnio",
+  "version": "1.0.0",
+  "description": "Publish and schedule social posts to Facebook, Instagram, TikTok, LinkedIn, Pinterest, X, and YouTube from an agent.",
+  "author": {
+    "name": "PubNio",
+    "url": "https://pubnio.com"
+  },
+  "homepage": "https://pubnio.com/agents",
+  "repository": "https://github.com/pubnio/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "pubnio",
+    "pnio",
+    "pubnio social media publishing",
+    "pubnio scheduling",
+    "pubnio mcp"
+  ],
+  "logo": "assets/icon.png"
+}

@@ -64,6 +64,24 @@ Hosted MCP server with OAuth: https://pubnio.com/mcp
 
 CLI and SDK install paths: https://pubnio.com/docs/quickstart/
 
+## For reviewers
+
+Create a free PubNio account at https://pubnio.com (public sign-up opening
+soon), create a workspace, connect a destination (for example a Facebook
+Page or Instagram account), then add the hosted MCP server
+https://pubnio.com/mcp and sign in with OAuth when prompted.
+
+Safe test prompts that publish nothing:
+
+- "List my connected destinations and check which are healthy."
+- "Draft a post for my connected destinations and validate it. Do not
+  publish it."
+
+Only confirmed publishes bill; drafts, schedules, preflight checks, and
+failed attempts are free. See the [MCP docs](https://pubnio.com/docs/mcp/),
+[Privacy Policy](https://pubnio.com/privacy), and
+[Terms of Service](https://pubnio.com/terms).
+
 ## Links
 
 - Pricing: https://pubnio.com/pricing

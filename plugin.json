@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pnio",
+  "version": "1.0.0",
+  "description": "Publish and schedule social posts to Facebook, Instagram, TikTok, LinkedIn, Pinterest, X, and YouTube from an agent.",
+  "author": {
+    "name": "PubNio",
+    "url": "https://pubnio.com"
+  },
+  "homepage": "https://pubnio.com/agents",
+  "repository": "https://github.com/pubnio/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "pubnio",
+    "pnio",
+    "pubnio social media publishing",
+    "pubnio scheduling",
+    "pubnio mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "PubNio",
+        "shortDescription": "Publish & schedule posts",
+        "longDescription": "PubNio publishes and schedules social posts to connected Facebook Pages, Instagram, TikTok, LinkedIn, Pinterest, X, and YouTube destinations from one workspace. Agents can list destinations, validate drafts before publishing, publish to exact targets, and schedule posts with idempotency keys.",
+        "developerName": "PubNio",
+        "category": "Productivity",
+        "capabilities": [
+          "Publish posts",
+          "Schedule posts",
+          "Validate drafts"
+        ],
+        "websiteURL": "https://pubnio.com",
+        "privacyPolicyURL": "https://pubnio.com/privacy",
+        "termsOfServiceURL": "https://pubnio.com/terms",
+        "defaultPrompt": [
+          "Draft a post for my connected destinations and validate it before publishing.",
+          "List my connected social destinations and check which are healthy.",
+          "Schedule a post for tomorrow morning to my connected accounts."
+        ],
+        "brandColor": "#171717",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

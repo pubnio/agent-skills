@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "pubnio": {
+      "type": "http",
+      "url": "https://pubnio.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://energetic-environment-53.authkit.app/oauth2/authorize",
+            "tokenUrl": "https://energetic-environment-53.authkit.app/oauth2/token",
+            "client": {
+              "mode": "cimd"
+            },
+            "authorizationServerBase": "https://energetic-environment-53.authkit.app",
+            "resource": "https://pubnio.com/mcp"
+          }
+        }
+      }
+    }
+  }
+}
