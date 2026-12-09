@@ -9,5 +9,17 @@
   "homepage": "https://pubnio.com/agents",
   "repository": "https://github.com/pubnio/agent-skills",
   "license": "MIT",
-  "privacyPolicyUrl": "https://pubnio.com/privacy"
+  "privacyPolicyUrl": "https://pubnio.com/privacy",
+  "displayName": "PubNio",
+  "keywords": [
+    "pubnio",
+    "pnio",
+    "social media",
+    "scheduling",
+    "publishing",
+    "mcp"
+  ],
+  "supportUrl": "https://pubnio.com/docs/mcp/",
+  "documentationUrl": "https://pubnio.com/docs/mcp/",
+  "termsOfServiceUrl": "https://pubnio.com/terms"
 }
