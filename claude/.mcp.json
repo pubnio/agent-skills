@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pubnio": {
+      "type": "http",
+      "url": "https://pubnio.com/mcp"
+    }
+  }
+}

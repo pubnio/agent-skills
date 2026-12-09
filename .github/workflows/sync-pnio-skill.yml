@@ -24,11 +24,13 @@ jobs:
           curl -fsSL \
             https://pubnio.com/.well-known/agent-skills/pnio/SKILL.md \
             -o skills/pnio/SKILL.md
+          mkdir -p claude/skills/pnio
+          cp skills/pnio/SKILL.md claude/skills/pnio/SKILL.md
 
       - name: Validate skill file
         run: |
-          head -n 1 skills/pnio/SKILL.md | grep -qx -- '---'
-          grep -qx 'name: pnio' skills/pnio/SKILL.md
+          head -n 1 claude/skills/pnio/SKILL.md | grep -qx -- '---'
+          grep -qx 'name: pnio' claude/skills/pnio/SKILL.md
 
       - name: Commit if changed
         run: |
@@ -38,6 +40,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add skills/pnio/SKILL.md
+          git add skills/pnio/SKILL.md claude/skills/pnio/SKILL.md
           git commit -m "chore: sync pnio skill from pubnio.com"
           git push

@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "pnio",
-      "source": "./",
+      "source": "./claude",
       "description": "Publish and schedule social posts to Facebook, Instagram, TikTok, LinkedIn, Pinterest, X, and YouTube from an agent."
     }
   ]
