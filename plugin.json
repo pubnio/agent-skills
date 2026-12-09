@@ -33,6 +33,7 @@
         "websiteURL": "https://pubnio.com",
         "privacyPolicyURL": "https://pubnio.com/privacy",
         "termsOfServiceURL": "https://pubnio.com/terms",
+        "supportURL": "https://pubnio.com/docs/mcp/",
         "defaultPrompt": [
           "Draft a post for my connected destinations and validate it before publishing.",
           "List my connected social destinations and check which are healthy.",
