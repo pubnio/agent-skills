@@ -8,5 +8,6 @@
   },
   "homepage": "https://pubnio.com/agents",
   "repository": "https://github.com/pubnio/agent-skills",
-  "license": "MIT"
+  "license": "MIT",
+  "privacyPolicyUrl": "https://pubnio.com/privacy"
 }
