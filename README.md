@@ -106,6 +106,16 @@ Rebuild it (validates review test cases, URLs, and MCP auth) with:
 
 Review credentials are entered only in OpenAI's portal, never in this repo.
 
+Updating after publication:
+
+1. MCP tool/instruction changes (in the PubNio monorepo) need no new ZIP:
+   open the plugin in the OpenAI portal → MCPs → Rescan.
+2. Metadata, skill, or asset changes: bump the patch version and rebuild —
+   `python3 scripts/build_openai_plugin.py --bump` — then in the portal:
+   Plugins → PubNio → Upload new version → upload `dist/pubnio-plugin.zip`,
+   wait for checks, and publish/submit the new version.
+3. Never edit a submitted ZIP by hand; the repo is the source.
+
 ## Scope
 
 This repository contains skill instructions only. Product source lives in a

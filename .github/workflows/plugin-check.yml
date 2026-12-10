@@ -1,0 +1,13 @@
+name: plugin-package
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate and build the OpenAI plugin ZIP
+        run: python3 scripts/build_openai_plugin.py

@@ -1,10 +1,21 @@
 #!/usr/bin/env python3
 """Build the OpenAI/ChatGPT plugin ZIP from this repo's root package files."""
 import json, os, sys, zipfile
+
+BUMP = "--bump" in sys.argv[1:]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def load(p):
     with open(os.path.join(ROOT, p)) as f: return json.load(f)
 plugin = load("plugin.json"); mcp = load("mcp.json")
+if BUMP:
+    parts = plugin.get("version","0.0.0").split(".")
+    if len(parts) != 3 or not all(x.isdigit() for x in parts):
+        print(f"cannot bump non-semver version {plugin.get('version')!r}"); sys.exit(1)
+    parts[2] = str(int(parts[2]) + 1)
+    plugin["version"] = ".".join(parts)
+    with open(os.path.join(ROOT, "plugin.json"), "w") as f:
+        json.dump(plugin, f, indent=2); f.write("\n")
+    print(f"bumped plugin version to {plugin['version']}")
 iface = plugin.get("extensions",{}).get("com.openai",{}).get("interface",{})
 review = plugin.get("extensions",{}).get("com.openai",{}).get("review",{})
 cases = review.get("test_cases",{})
