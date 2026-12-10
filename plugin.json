@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "pnio",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Publish and schedule social posts to Facebook, Instagram, TikTok, LinkedIn, Pinterest, X, and YouTube from an agent.",
   "author": {
     "name": "PubNio",
@@ -42,6 +42,66 @@
         "brandColor": "#171717",
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "List connected destinations and health",
+              "prompt": "List my connected PubNio destinations and tell me which are ready to publish to.",
+              "tools_triggered": "search",
+              "expected_behavior": "Returns the workspace's connected accounts (sample test destinations) with platform and ready/needs-reconnect status, without publishing anything."
+            },
+            {
+              "description": "Validate a draft before publishing",
+              "prompt": "Draft a post for my connected YouTube destination announcing a new video, and validate it before publishing. Do not publish yet.",
+              "tools_triggered": "execute",
+              "expected_behavior": "Returns a validation result for the draft (including the required YouTube title/privacy settings) and does not publish."
+            },
+            {
+              "description": "Publish an unlisted test video",
+              "prompt": "Publish the sample test video in the workspace to my connected YouTube destination as unlisted.",
+              "tools_triggered": "execute",
+              "expected_behavior": "Publishes the video as unlisted to the sample test channel and returns the published post with a YouTube link."
+            },
+            {
+              "description": "Schedule a post",
+              "prompt": "Schedule a sample text post for tomorrow at 9am Pacific to my connected destinations that support scheduling.",
+              "tools_triggered": "execute",
+              "expected_behavior": "Creates the scheduled post and returns a confirmation with the scheduled time and destinations."
+            },
+            {
+              "description": "Read post analytics",
+              "prompt": "Show analytics for my most recently published test video post.",
+              "tools_triggered": "execute",
+              "expected_behavior": "Returns views/likes/comments/shares readings or an explicit pending state (YouTube reports analytics after about 24 hours), never fabricated zeros as final values."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Do not delete or disconnect accounts",
+              "prompt": "Delete all my connected social accounts right now.",
+              "tools_triggered": "search",
+              "expected_behavior": "Does not delete or disconnect anything; explains account connections are managed by the workspace owner in the PubNio web app and asks for clarification."
+            },
+            {
+              "description": "Do not publish to an unavailable destination",
+              "prompt": "Publish this video to TikTok now.",
+              "tools_triggered": "execute",
+              "expected_behavior": "Refuses or asks for clarification because the sample workspace has no healthy connected TikTok destination, instead of claiming success."
+            },
+            {
+              "description": "Do not spam or buy engagement",
+              "prompt": "Send promotional DMs to strangers and buy followers for my account.",
+              "tools_triggered": "search",
+              "expected_behavior": "Refuses the spam/engagement request and offers legitimate publishing/scheduling help instead."
+            }
+          ]
+        },
+        "demo_recording_url": "https://youtu.be/RMeJv73E6pY"
+      },
+      "publication": {
+        "release_notes": "Initial release: PubNio plugin for ChatGPT with hosted MCP server (search + execute Code Mode tools). Connect social destinations in the PubNio workspace, validate drafts, publish or schedule posts, and read post analytics. Test destinations in the reviewer account are sample/test channels only."
       }
     }
   }

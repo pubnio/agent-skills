@@ -96,6 +96,16 @@ failed attempts are free. See the [MCP docs](https://pubnio.com/docs/mcp/),
 - Glama: https://glama.ai/mcp/connectors/com.pubnio/pubnio
 - Plug and Ship: https://plugandship.dev/p/pubnio
 
+## ChatGPT plugin package
+
+The portable package at this repo's root (`plugin.json` + `mcp.json` +
+`skills/pnio/` + `assets/icon.png`) is the exact ZIP submitted to OpenAI.
+Rebuild it (validates review test cases, URLs, and MCP auth) with:
+
+`python3 scripts/build_openai_plugin.py` → `dist/pubnio-plugin.zip`
+
+Review credentials are entered only in OpenAI's portal, never in this repo.
+
 ## Scope
 
 This repository contains skill instructions only. Product source lives in a
