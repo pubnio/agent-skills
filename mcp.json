@@ -3,7 +3,7 @@
   "mcpServers": {
     "pubnio": {
       "type": "streamable-http",
-      "url": "https://pubnio.com/mcp",
+      "url": "https://pubnio.com/mcp/tools",
       "extensions": {
         "com.openai": {
           "auth": {
