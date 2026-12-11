@@ -1,7 +1,7 @@
 {
   "name": "pnio",
   "description": "Publish and schedule social posts to Facebook, Instagram, TikTok, LinkedIn, Pinterest, X, and YouTube from an agent.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "PubNio",
     "url": "https://pubnio.com"
@@ -21,5 +21,6 @@
   ],
   "supportUrl": "https://pubnio.com/docs/mcp/",
   "documentationUrl": "https://pubnio.com/docs/mcp/",
-  "termsOfServiceUrl": "https://pubnio.com/terms"
+  "termsOfServiceUrl": "https://pubnio.com/terms",
+  "icon": "./logo.png"
 }
